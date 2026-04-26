@@ -36,15 +36,6 @@
       "strict": false
     },
     {
-      "description": "Create Cursor rules for persistent AI guidance. Use when you want to create a rule, add coding standards, set up project conventions, configure file-specific patterns, create RULE.md files, or asks about .cursor/rules/ or AGENTS.md.",
-      "name": "create-rule",
-      "skills": [
-        "./"
-      ],
-      "source": "./create-rule",
-      "strict": false
-    },
-    {
       "description": "Guides users through creating effective Agent Skills for Cursor. Use when you want to create, write, or author a new skill, or asks about skill structure, best practices, or SKILL.md format.",
       "name": "create-skill",
       "skills": [
@@ -72,21 +63,12 @@
       "strict": false
     },
     {
-      "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
-      "name": "pdf",
+      "description": "Get current weather and forecasts (no API key required).",
+      "name": "weather",
       "skills": [
         "./"
       ],
-      "source": "./pdf",
-      "strict": false
-    },
-    {
-      "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry API; perform read-only queries with the bundled script and require `SENTRY_AUTH_TOKEN`.",
-      "name": "sentry",
-      "skills": [
-        "./"
-      ],
-      "source": "./sentry",
+      "source": "./weather",
       "strict": false
     }
   ]
