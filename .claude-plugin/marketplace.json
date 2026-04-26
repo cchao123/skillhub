@@ -1,9 +1,9 @@
 {
   "metadata": {
     "description": "Skills backup synced by Skills Manager",
-    "version": "2026.04.20"
+    "version": "2026.04.26"
   },
-  "name": "cchao-skills",
+  "name": "skillhub",
   "owner": {
     "name": "cchao123"
   },
@@ -45,57 +45,12 @@
       "strict": false
     },
     {
-      "description": "Create Cursor rules for persistent AI guidance. Use when you want to create a rule, add coding standards, set up project conventions, configure file-specific patterns, create RULE.md files, or asks about .cursor/rules/ or AGENTS.md.",
-      "name": "create-rule",
-      "skills": [
-        "./"
-      ],
-      "source": "./create-rule",
-      "strict": false
-    },
-    {
       "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
       "name": "figma",
       "skills": [
         "./"
       ],
       "source": "./figma",
-      "strict": false
-    },
-    {
-      "description": "Best practices for Remotion - Video creation in React",
-      "name": "remotion-best-practices",
-      "skills": [
-        "./"
-      ],
-      "source": "./remotion-best-practices",
-      "strict": false
-    },
-    {
-      "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry API; perform read-only queries with the bundled script and require `SENTRY_AUTH_TOKEN`.",
-      "name": "sentry",
-      "skills": [
-        "./"
-      ],
-      "source": "./sentry",
-      "strict": false
-    },
-    {
-      "description": "Runs the rest of a /shell request as a literal shell command. Use only when the user explicitly invokes /shell and wants the following text executed directly in the terminal.",
-      "name": "shell",
-      "skills": [
-        "./"
-      ],
-      "source": "./shell",
-      "strict": false
-    },
-    {
-      "description": "Get current weather and forecasts (no API key required).",
-      "name": "weather",
-      "skills": [
-        "./"
-      ],
-      "source": "./weather",
       "strict": false
     }
   ]
