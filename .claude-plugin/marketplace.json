@@ -45,6 +45,33 @@
       "strict": false
     },
     {
+      "description": "Create Cursor rules for persistent AI guidance. Use when you want to create a rule, add coding standards, set up project conventions, configure file-specific patterns, create RULE.md files, or asks about .cursor/rules/ or AGENTS.md.",
+      "name": "create-rule",
+      "skills": [
+        "./"
+      ],
+      "source": "./create-rule",
+      "strict": false
+    },
+    {
+      "description": "Guides users through creating effective Agent Skills for Cursor. Use when you want to create, write, or author a new skill, or asks about skill structure, best practices, or SKILL.md format.",
+      "name": "create-skill",
+      "skills": [
+        "./"
+      ],
+      "source": "./create-skill",
+      "strict": false
+    },
+    {
+      "description": "Create custom subagents for specialized AI tasks. Use when you want to create a new type of subagent, set up task-specific agents, configure code reviewers, debuggers, or domain-specific assistants with custom prompts.",
+      "name": "create-subagent",
+      "skills": [
+        "./"
+      ],
+      "source": "./create-subagent",
+      "strict": false
+    },
+    {
       "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting.",
       "name": "figma",
       "skills": [
