@@ -9,15 +9,6 @@
   },
   "plugins": [
     {
-      "description": "Keep a PR merge-ready by triaging comments, resolving clear conflicts, and fixing CI in a loop.",
-      "name": "babysit",
-      "skills": [
-        "./"
-      ],
-      "source": "./babysit",
-      "strict": false
-    },
-    {
       "description": "A Cursor Canvas is a live React app that the user can open beside the chat. You MUST use a canvas when the agent produces a standalone analytical artifact — quantitative analyses, billing investigations, security audits, architecture reviews, data-heavy content, timelines, charts, tables, interactive explorations, repeatable tools, or any response that benefits from visual layout. Especially prefer a canvas when presenting results from MCP tools (Datadog, Databricks, Linear, Sentry, Slack, etc.) where the data is the deliverable — render it in a rich canvas rather than dumping it into a markdown table or code block. If you catch yourself about to write a markdown table, stop and use a canvas instead. You MUST also read this skill whenever you create, edit, or debug any .canvas.tsx file.",
       "name": "canvas",
       "skills": [
@@ -78,6 +69,24 @@
         "./"
       ],
       "source": "./figma",
+      "strict": false
+    },
+    {
+      "description": "Use when tasks involve reading, creating, or reviewing PDF files where rendering and layout matter; prefer visual checks by rendering pages (Poppler) and use Python tools such as `reportlab`, `pdfplumber`, and `pypdf` for generation and extraction.",
+      "name": "pdf",
+      "skills": [
+        "./"
+      ],
+      "source": "./pdf",
+      "strict": false
+    },
+    {
+      "description": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry API; perform read-only queries with the bundled script and require `SENTRY_AUTH_TOKEN`.",
+      "name": "sentry",
+      "skills": [
+        "./"
+      ],
+      "source": "./sentry",
       "strict": false
     }
   ]
